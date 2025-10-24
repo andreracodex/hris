@@ -140,7 +140,7 @@ class EmployeeController extends Controller
     public function create(Request $request){
 
         $request->validate([
-            'image' => 'required|image|mimes:jpg,jpeg|max:2048',
+            'image' => 'required|max:2048',
             'name' => 'required',
             'last_name' => 'required',
             'email' => 'required',

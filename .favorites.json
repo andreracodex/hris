@@ -1,0 +1,56 @@
+[
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\app",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\app",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "NiSZ6zPR1wrXj7gQ"
+    },
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\resources",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\resources",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "71oT4aNMIQKLiukE"
+    },
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\routes",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\routes",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "pFrGP8WzaE4tglVZ"
+    },
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\public",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\public",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "HDwy83cJBkGnSVUq"
+    },
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\database",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\database",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "xInGYr6RX5MOiwbv"
+    },
+    {
+        "type": "Directory",
+        "name": "c:\\Laragon\\www\\BMIS\\config",
+        "parent_id": null,
+        "fsPath": "c:\\Laragon\\www\\BMIS\\config",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "GIPs3d42FhUSWVJR"
+    }
+]
